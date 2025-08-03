@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36119.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MultiCurrencyWallets", "MultiCurrencyWallets\MultiCurrencyWallets.csproj", "{B6C4D076-0E18-47DA-91BD-52459C7295A8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MultiCurrencyWallets.Tests", "MultiCurrencyWallets.Tests\MultiCurrencyWallets.Tests.csproj", "{3D7AA392-FCD3-45F4-B20C-6586E7FC2814}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B6C4D076-0E18-47DA-91BD-52459C7295A8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B6C4D076-0E18-47DA-91BD-52459C7295A8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B6C4D076-0E18-47DA-91BD-52459C7295A8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B6C4D076-0E18-47DA-91BD-52459C7295A8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3D7AA392-FCD3-45F4-B20C-6586E7FC2814}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3D7AA392-FCD3-45F4-B20C-6586E7FC2814}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3D7AA392-FCD3-45F4-B20C-6586E7FC2814}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3D7AA392-FCD3-45F4-B20C-6586E7FC2814}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E9BB4C54-D79E-4CC0-806C-12C317AE2BA7}
+	EndGlobalSection
+EndGlobal
